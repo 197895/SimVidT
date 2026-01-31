@@ -1,0 +1,17 @@
+.vscode
+.xmake
+data
+xbuild
+build
+xmake-build
+oldgit
+oldxmake.lua
+vitdet
+vitdet2
+vitis_hls.log
+reports
+sync_log
+vitdet_cmd
+testspace
+report
+vitdet2_*
